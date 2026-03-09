@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#main {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    background: linear-gradient(180deg, #1a1a1a, black);
+    padding: 25px 20px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9);
+    width: 340px;
+}
+
+#display {
+    grid-column: 1 / -1;
+    font-size: 2.2rem;
+    padding: 15px 20px;
+    white-space: nowrap;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    height: 100px;
+    resize: none;
+    margin: 0;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #2b2b2b, #1a1a1a);
+    color: white;
+    text-align: right;
+    box-shadow: inset 0 -4px 6px rgba(255, 255, 255, 0.03), 0 4px 0 rgba(0, 0, 0, 0.6);
+}
+
+#display::-webkit-scrollbar {
+    display: none;
+}
+
+#display:focus {
+    outline: 2px solid transparent;
+}
+
+button {
+    width: 100%;
+    height: 70px;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #2e2e2e, #191919);
+    color: white;
+    box-shadow: 0 6px 0 rgba(0, 0, 0, 0.6), inset 0 -3px 6px rgba(255, 255, 255, 0.02);
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+button:hover {
+    background: linear-gradient(180deg, #3a3a3a, #222);
+}
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 3px 0 rgba(0, 0, 0, 0.6), inset 0 -2px 5px rgba(255, 255, 255, 0.05);
+}
+
+#equal {
+    grid-column: 3 / -1;
+    background: linear-gradient(180deg, #a67c00, #5c4600);
+    box-shadow: 0 6px 0 rgba(0, 0, 0, 0.6), inset 0 -3px 6px rgba(255, 255, 255, 0.05);
+}
+
+#esc,#del {
+    background: linear-gradient(180deg, #990000, #550000);
+}
